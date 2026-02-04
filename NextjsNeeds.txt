@@ -1,0 +1,48 @@
+https://v2.tailwindcss.com/docs
+https://tailwindcss.com/docs/colors
+https://daisyui.com/ library for tailwind
+https://daisyui.com/
+to install daisy: npm i -D daisyui@latest
+
+tos sort data
+fast npm (install it)
+npm i fast-sort
+install zod for validation request:zod
+npm install zod
+install prisma us orm for send and get data back to a database
+npm install prisma
+
+log service:sentry.io
+
+for my project 
+-create laoding file: loading.tsx and daisi for add loading type
+-not-founds.tsx
+schema.tsx: pour toutes les validation au niveau de chacune des table de bd , chaque table devra en avoir
+
+for handle DataBase with prisma
+-download Mysql from mysql.com
+and datagrip or mysqlWorkbrench for working wuth dataBase
+-install prisma with npm and another for vscode
+npm prisma init : to setup prisma
+go to prisma connxion url in google
+go to prisma model in google
+npx prisma format
+npx prisma migrate dev
+prisma nextjs prismaclient in google : copy all the code an d pastle in client.ts
+
+For uploading File
+-use cloudinary: npm install next-cloudinary
+-go to cloudinary in google and take the rest of information
+
+for uploading image:
+-
+
+FOR haandle authentification
+-NextAuth.js:npm install next-auth
+
+For sending Email
+react Email
+npm i react-email @react-email/components
+
+send mail: npm install resent
+
